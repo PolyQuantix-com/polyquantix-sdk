@@ -10,7 +10,7 @@
 
 *The shared engine powering all PolyQuantix trading bots — signal consumption, order execution, position tracking, risk management, and real-time analytics.*
 
-[Website](https://www.polyquantix.com) · [Platform](https://platform.polyquantix.com) · [Live Strategies](https://mega.polyquantix.com) · [Documentation](#documentation)
+[Website](https://www.polyquantix.com) · [Platform](https://platform.polyquantix.com) · [Live Strategies](https://polyquantix.com/pages/strategies.html) · [Documentation](#documentation)
 
 </div>
 
@@ -115,6 +115,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 **[PolyQuantix](https://www.polyquantix.com)** — Quantitative Trading on Polymarket
 
-[Create Free Account](https://platform.polyquantix.com/register) · [View Live Strategies](https://mega.polyquantix.com) · [Signal API](https://www.polyquantix.com/pages/api.html)
+[Create Free Account](https://platform.polyquantix.com/register) · [View Live Strategies](https://polyquantix.com/pages/strategies.html) · [Signal API](https://www.polyquantix.com/pages/api.html)
 
 </div>
